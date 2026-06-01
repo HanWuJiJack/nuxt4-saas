@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme {
+  --font-sans: "Noto Sans SC", sans-serif;
+  /* --font-sans: "Ma Shan Zheng", cursive; */
+  /* --color-brand-500: #3b82f6;
+  --breakpoint-3xl: 1920px; */
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background: #f5f7fb;
+}
